@@ -1,7 +1,7 @@
 {
   "meta": {
     "asOf": "2026-12-02",
-    "scrapedAt": "2026-12-02T06:18:47.797Z",
+    "scrapedAt": "2026-12-02T21:51:01.512Z",
     "live": true,
     "sources": [
       "สมาคมผู้ส่งออกข้าวไทย",
@@ -3002,7 +3002,7 @@
       "id": "px-83",
       "commodity_id": "cmd-cassava-root",
       "source_id": "src-cassava",
-      "price_date": "2026-11-23",
+      "price_date": "2026-11-25",
       "min_price": 3.35,
       "max_price": 4.6,
       "avg_price": 4.34,
@@ -3013,7 +3013,7 @@
       "id": "px-84",
       "commodity_id": "cmd-cassava-root",
       "source_id": "src-cassava",
-      "price_date": "2026-11-25",
+      "price_date": "2026-11-27",
       "min_price": 3.35,
       "max_price": 4.6,
       "avg_price": 4.34,
@@ -3024,10 +3024,10 @@
       "id": "px-85",
       "commodity_id": "cmd-cassava-root",
       "source_id": "src-cassava",
-      "price_date": "2026-11-27",
+      "price_date": "2026-11-30",
       "min_price": 3.35,
       "max_price": 4.6,
-      "avg_price": 4.34,
+      "avg_price": 4.28,
       "unit": "บาท/กก.",
       "status": "official"
     },
@@ -3035,10 +3035,10 @@
       "id": "px-86",
       "commodity_id": "cmd-cassava-root",
       "source_id": "src-cassava",
-      "price_date": "2026-11-30",
-      "min_price": 3.35,
+      "price_date": "2026-12-02",
+      "min_price": 3.9,
       "max_price": 4.6,
-      "avg_price": 4.28,
+      "avg_price": 4.27,
       "unit": "บาท/กก.",
       "status": "official"
     }
