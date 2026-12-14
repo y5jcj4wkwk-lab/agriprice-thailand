@@ -1,7 +1,7 @@
 {
   "meta": {
     "asOf": "2026-12-14",
-    "scrapedAt": "2026-12-14T17:47:41.773Z",
+    "scrapedAt": "2026-12-14T20:08:49.557Z",
     "live": true,
     "sources": [
       "สมาคมผู้ส่งออกข้าวไทย",
@@ -15,8 +15,8 @@
       "ข้าวเป็นราคาข้าวสารส่งออก FOB กรุงเทพ (ดอลลาร์/ตัน × อัตราขายบาท ธปท.) ไม่ใช่ราคาข้าวเปลือกที่นา",
       "ยาง: ใช้ราคาตลาดท้องถิ่นล่าสุดที่ตรวจสอบได้ หากหน้าเว็บสมาคมไม่ตอบ",
       "น้ำยางอ้างอิงคอลัมน์น้ำยางของสมาคมยางพาราไทย (* สมาคมน้ำยางข้นไทย)",
+      "ข้าวโพด: ใช้ราคาโรงงานล่าสุดที่ตรวจสอบได้",
       "ผลปาล์มเป็นราคารับซื้อทะลายสดอ้างอิง สศก. ไม่ใช่ราคาน้ำมันปาล์มดิบ",
-      "มันสำปะหลัง: ใช้ราคารับซื้อโรงแป้งนครราชสีมาล่าสุดที่ตรวจสอบได้",
       "ยาง: ตารางเดือนปัจจุบันยังว่าง — คงราคาประกาศล่าสุด 2026-11-27"
     ]
   },
@@ -2758,29 +2758,7 @@
       "status": "official"
     },
     {
-      "id": "px-61",
-      "commodity_id": "cmd-palm-ffb",
-      "source_id": "src-chumphon",
-      "price_date": "2026-11-12",
-      "min_price": 7.2,
-      "max_price": 7.7,
-      "avg_price": 7.38,
-      "unit": "บาท/กก.",
-      "status": "official"
-    },
-    {
-      "id": "px-62",
-      "commodity_id": "cmd-palm-ffb",
-      "source_id": "src-chumphon",
-      "price_date": "2026-11-13",
-      "min_price": 7.2,
-      "max_price": 7.7,
-      "avg_price": 7.38,
-      "unit": "บาท/กก.",
-      "status": "official"
-    },
-    {
-      "id": "px-63",
+      "id": "px-51",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-11-16",
@@ -2791,7 +2769,7 @@
       "status": "official"
     },
     {
-      "id": "px-64",
+      "id": "px-52",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-11-17",
@@ -2802,7 +2780,7 @@
       "status": "official"
     },
     {
-      "id": "px-65",
+      "id": "px-53",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-11-18",
@@ -2813,7 +2791,7 @@
       "status": "official"
     },
     {
-      "id": "px-66",
+      "id": "px-54",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-11-19",
@@ -2824,7 +2802,7 @@
       "status": "official"
     },
     {
-      "id": "px-67",
+      "id": "px-55",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-11-20",
@@ -2835,7 +2813,7 @@
       "status": "official"
     },
     {
-      "id": "px-68",
+      "id": "px-56",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-11-23",
@@ -2846,7 +2824,7 @@
       "status": "official"
     },
     {
-      "id": "px-69",
+      "id": "px-57",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-11-24",
@@ -2857,7 +2835,7 @@
       "status": "official"
     },
     {
-      "id": "px-70",
+      "id": "px-58",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-11-25",
@@ -2868,7 +2846,7 @@
       "status": "official"
     },
     {
-      "id": "px-71",
+      "id": "px-59",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-11-26",
@@ -2879,7 +2857,7 @@
       "status": "official"
     },
     {
-      "id": "px-72",
+      "id": "px-60",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-11-27",
@@ -2890,7 +2868,7 @@
       "status": "official"
     },
     {
-      "id": "px-73",
+      "id": "px-61",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-11-30",
@@ -2901,7 +2879,7 @@
       "status": "official"
     },
     {
-      "id": "px-74",
+      "id": "px-62",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-12-01",
@@ -2912,7 +2890,7 @@
       "status": "official"
     },
     {
-      "id": "px-75",
+      "id": "px-63",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-12-02",
@@ -2923,7 +2901,7 @@
       "status": "official"
     },
     {
-      "id": "px-76",
+      "id": "px-64",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-12-03",
@@ -2934,7 +2912,7 @@
       "status": "official"
     },
     {
-      "id": "px-77",
+      "id": "px-65",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-12-04",
@@ -2945,7 +2923,7 @@
       "status": "official"
     },
     {
-      "id": "px-78",
+      "id": "px-66",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-12-08",
@@ -2956,7 +2934,7 @@
       "status": "official"
     },
     {
-      "id": "px-79",
+      "id": "px-67",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-12-09",
@@ -2967,7 +2945,7 @@
       "status": "official"
     },
     {
-      "id": "px-80",
+      "id": "px-68",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-12-11",
@@ -2978,7 +2956,18 @@
       "status": "official"
     },
     {
-      "id": "px-81",
+      "id": "px-69",
+      "commodity_id": "cmd-palm-ffb",
+      "source_id": "src-chumphon",
+      "price_date": "2026-12-14",
+      "min_price": 6.9,
+      "max_price": 8,
+      "avg_price": 7.48,
+      "unit": "บาท/กก.",
+      "status": "official"
+    },
+    {
+      "id": "px-70",
       "commodity_id": "cmd-cassava-root",
       "source_id": "src-cassava",
       "price_date": "2026-12-07",
@@ -2989,7 +2978,7 @@
       "status": "official"
     },
     {
-      "id": "px-82",
+      "id": "px-71",
       "commodity_id": "cmd-cassava-root",
       "source_id": "src-cassava",
       "price_date": "2026-12-09",
@@ -3000,7 +2989,7 @@
       "status": "official"
     },
     {
-      "id": "px-83",
+      "id": "px-72",
       "commodity_id": "cmd-cassava-root",
       "source_id": "src-cassava",
       "price_date": "2026-12-11",
@@ -3011,7 +3000,7 @@
       "status": "official"
     },
     {
-      "id": "px-84",
+      "id": "px-73",
       "commodity_id": "cmd-cassava-root",
       "source_id": "src-cassava",
       "price_date": "2026-12-14",
