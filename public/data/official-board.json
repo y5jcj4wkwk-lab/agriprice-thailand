@@ -1,7 +1,7 @@
 {
   "meta": {
-    "asOf": "2026-12-29",
-    "scrapedAt": "2026-12-30T09:40:12.300Z",
+    "asOf": "2026-12-30",
+    "scrapedAt": "2026-12-30T11:24:24.679Z",
     "live": true,
     "sources": [
       "สมาคมผู้ส่งออกข้าวไทย",
@@ -2650,17 +2650,6 @@
       "id": "px-51",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
-      "price_date": "2026-11-30",
-      "min_price": 6.9,
-      "max_price": 7.5,
-      "avg_price": 7.03,
-      "unit": "บาท/กก.",
-      "status": "official"
-    },
-    {
-      "id": "px-52",
-      "commodity_id": "cmd-palm-ffb",
-      "source_id": "src-chumphon",
       "price_date": "2026-12-01",
       "min_price": 6.9,
       "max_price": 7.5,
@@ -2669,7 +2658,7 @@
       "status": "official"
     },
     {
-      "id": "px-53",
+      "id": "px-52",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-12-02",
@@ -2680,7 +2669,7 @@
       "status": "official"
     },
     {
-      "id": "px-54",
+      "id": "px-53",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-12-03",
@@ -2691,7 +2680,7 @@
       "status": "official"
     },
     {
-      "id": "px-55",
+      "id": "px-54",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-12-04",
@@ -2702,7 +2691,7 @@
       "status": "official"
     },
     {
-      "id": "px-56",
+      "id": "px-55",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-12-08",
@@ -2713,7 +2702,7 @@
       "status": "official"
     },
     {
-      "id": "px-57",
+      "id": "px-56",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-12-09",
@@ -2724,7 +2713,7 @@
       "status": "official"
     },
     {
-      "id": "px-58",
+      "id": "px-57",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-12-11",
@@ -2735,7 +2724,7 @@
       "status": "official"
     },
     {
-      "id": "px-59",
+      "id": "px-58",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-12-14",
@@ -2746,7 +2735,7 @@
       "status": "official"
     },
     {
-      "id": "px-60",
+      "id": "px-59",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-12-15",
@@ -2757,7 +2746,7 @@
       "status": "official"
     },
     {
-      "id": "px-61",
+      "id": "px-60",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-12-17",
@@ -2768,7 +2757,7 @@
       "status": "official"
     },
     {
-      "id": "px-62",
+      "id": "px-61",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-12-18",
@@ -2779,7 +2768,7 @@
       "status": "official"
     },
     {
-      "id": "px-63",
+      "id": "px-62",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-12-21",
@@ -2790,7 +2779,7 @@
       "status": "official"
     },
     {
-      "id": "px-64",
+      "id": "px-63",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-12-22",
@@ -2801,7 +2790,7 @@
       "status": "official"
     },
     {
-      "id": "px-65",
+      "id": "px-64",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-12-23",
@@ -2812,7 +2801,7 @@
       "status": "official"
     },
     {
-      "id": "px-66",
+      "id": "px-65",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-12-24",
@@ -2823,7 +2812,7 @@
       "status": "official"
     },
     {
-      "id": "px-67",
+      "id": "px-66",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-12-25",
@@ -2834,7 +2823,7 @@
       "status": "official"
     },
     {
-      "id": "px-68",
+      "id": "px-67",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-12-28",
@@ -2845,13 +2834,24 @@
       "status": "official"
     },
     {
-      "id": "px-69",
+      "id": "px-68",
       "commodity_id": "cmd-palm-ffb",
       "source_id": "src-chumphon",
       "price_date": "2026-12-29",
       "min_price": 7.5,
       "max_price": 8.5,
       "avg_price": 7.88,
+      "unit": "บาท/กก.",
+      "status": "official"
+    },
+    {
+      "id": "px-69",
+      "commodity_id": "cmd-palm-ffb",
+      "source_id": "src-chumphon",
+      "price_date": "2026-12-30",
+      "min_price": 8,
+      "max_price": 8.5,
+      "avg_price": 8.25,
       "unit": "บาท/กก.",
       "status": "official"
     },
